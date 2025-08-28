@@ -1,0 +1,43 @@
+/* Personalize o menu para refletir sua identidade */
+.navegacao{
+    height: 112px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 3rem;
+}
+
+@media (max-width: 774px) {
+    .navegacao {
+        flex-direction: column;
+        height: 72px;
+        padding: 1rem;
+    }
+
+    .link {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Tema Escuro: Estilo para o componente Menu */
+.menu {
+    background-color: var(--cor-fundo-secundaria);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.menu a {
+    color: var(--cor-texto-principal);
+    text-decoration: none;
+    margin: 0 1rem;
+    font-family: var(--fonte-principal);
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: var(--cor-detalhe);
+}

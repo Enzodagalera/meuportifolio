@@ -1,0 +1,13 @@
+/* Tema Escuro: Estilo para o componente Rodapé */
+.rodape {
+    background-color: var(--cor-fundo-secundaria);
+    color: var(--cor-texto-secundaria);
+    text-align: center;
+    padding: 1rem 0;
+    border-top: 1px solid var(--cor-detalhe);
+}
+
+.rodape p {
+    margin: 0;
+    font-size: 0.875rem;
+}

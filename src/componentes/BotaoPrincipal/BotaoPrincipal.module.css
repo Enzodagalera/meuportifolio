@@ -1,0 +1,28 @@
+/* Estilo atualizado para um botão moderno e vibrante */
+.botaoPrincipal {
+    display: inline-block;
+    border-radius: 24px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.125rem;
+    line-height: 1.125rem;
+    background: linear-gradient(135deg, #107C10, #0E640E);
+    color: #FFFFFF;
+    border: 3px solid #107C10;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.botaoPrincipal.lg {
+    padding: 1.5rem 2.75rem;
+    font-size: 1.5rem;
+    line-height: 1.125rem;
+}
+
+.botaoPrincipal:hover {
+    background: linear-gradient(135deg, #0E640E, #107C10);
+    border-color: #0E640E;
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+

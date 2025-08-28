@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "titulo": "Minha Jornada na Programação",
+        "texto": "Desde pequeno, sempre fui fascinado por tecnologia. Minha jornada começou com curiosidade sobre como os computadores funcionam e evoluiu para aprender linguagens de programação. Hoje, sou apaixonado por criar soluções inovadoras e compartilhar meu conhecimento com outros desenvolvedores."
+    },
+    {
+        "id": 2,
+        "titulo": "Por que Escolhi Front-End?",
+        "texto": "O desenvolvimento Front-End me permite combinar criatividade e lógica. Adoro transformar ideias em interfaces bonitas e funcionais, proporcionando experiências incríveis para os usuários. Cada projeto é uma nova oportunidade de aprender e crescer."
+    },
+    {
+        "id": 3,
+        "titulo": "Dicas Para Iniciantes Noobs",
+        "texto": "Se você está começando na programação, minha dica é: seja curioso e persistente. Aprenda o básico, pratique bastante e não tenha medo de errar. Participe de comunidades, colabore em projetos e nunca pare de aprender."
+    },
+    {
+        "id": 4,
+        "titulo": "Meu Projeto Favorito",
+        "texto": "Um dos projetos que mais me orgulho foi criar um site interativo para uma ONG local. Foi incrível ver como a tecnologia pode impactar positivamente a vida das pessoas e ajudar uma causa tão importante."
+    },
+    {
+        "id": 5,
+        "titulo": "Como Me Mantenho Atualizado?",
+        "texto": "A área de tecnologia está sempre evoluindo, e eu gosto de acompanhar as tendências lendo blogs, participando de cursos online e experimentando novas ferramentas. A troca de conhecimento com outros desenvolvedores também é essencial."
+    }
+]
